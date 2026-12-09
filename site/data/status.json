@@ -1,57 +1,14 @@
 {
  "waterproof-stickers": {
   "ok": true,
-  "checked": "2026-12-08T13:58+08:00",
+  "checked": "2026-12-09T11:18+08:00",
   "samples": 22,
   "mismatches": []
  },
  "standard-namecards": {
-  "ok": false,
-  "checked": "2026-12-08T13:58+08:00",
+  "ok": true,
+  "checked": "2026-12-09T11:18+08:00",
   "samples": 21,
-  "mismatches": [
-   {
-    "spec": {
-     "mi": 2,
-     "si": 1,
-     "q": 5944,
-     "corners": false,
-     "speed": "urgent",
-     "proof": "digital",
-     "size": 1,
-     "designs": 1
-    },
-    "page": 116,
-    "live": null
-   },
-   {
-    "spec": {
-     "mi": 2,
-     "si": 0,
-     "q": 473,
-     "corners": false,
-     "speed": "super",
-     "proof": "none",
-     "size": 1,
-     "designs": 1
-    },
-    "page": 51,
-    "live": null
-   },
-   {
-    "spec": {
-     "mi": 2,
-     "si": 0,
-     "q": 19674,
-     "corners": true,
-     "speed": "super",
-     "proof": "none",
-     "size": 0,
-     "designs": 1
-    },
-    "page": 493,
-    "live": null
-   }
-  ]
+  "mismatches": []
  }
 }
